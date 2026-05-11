@@ -1,0 +1,5 @@
+[ 2026-05-11 10:51:19,551 ] root - DEBUG - This is a debug message.
+[ 2026-05-11 10:51:19,552 ] root - INFO - This is an info message.
+[ 2026-05-11 10:51:19,552 ] root - WARNING - This is a warning message.
+[ 2026-05-11 10:51:19,552 ] root - ERROR - This is an error message.
+[ 2026-05-11 10:51:19,553 ] root - CRITICAL - This is a critical message.

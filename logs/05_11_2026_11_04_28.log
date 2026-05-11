@@ -1,0 +1,3 @@
+[ 2026-05-11 11:04:28,912 ] root - DEBUG - This is a debug message.
+[ 2026-05-11 11:04:29,052 ] root - ERROR - unsupported operand type(s) for +: 'int' and 'str'
+[ 2026-05-11 11:04:29,053 ] root - ERROR - Error occurred in python script: [R:\g\copy_yt_mlops\demo.py] at line number [14]: unsupported operand type(s) for +: 'int' and 'str'
